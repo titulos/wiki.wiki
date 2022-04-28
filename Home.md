@@ -10,3 +10,6 @@ Alguns temas:
   - [[ECDSA]]
   - [[Diffie–Hellman]]
   - [[Schnorr Signatures]]
+
+- Open bugs
+  - https://github.com/github/docs/issues/15727

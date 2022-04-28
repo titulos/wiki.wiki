@@ -1,0 +1,1 @@
+- [![NFT em 10 minutos](https://img.youtube.com/vi/FpxMANUK1S0/0.jpg)](https://www.youtube.com/watch?v=FpxMANUK1S0)

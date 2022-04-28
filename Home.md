@@ -1,1 +1,11 @@
-Welcome to the wiki wiki!
+Alguns temas:
+
+- Bitcoin
+  - [[Taproot]]
+    - [[Schnorr Signatures]]
+    - [[Tapscript]]
+
+- Criptografia
+  - [[ECDSA]]
+  - [[Diffie–Hellman]]
+  - [[Schnorr Signatures]]

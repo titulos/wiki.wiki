@@ -3,6 +3,7 @@ Alguns temas:
 - Bitcoin
   - [[Transactions]]
     - UTXO
+    - Script
   - [[Segwit]]
     - [[Taproot]]
       - [[Schnorr Signatures]]

@@ -9,11 +9,15 @@ Alguns temas:
     - [[Taproot]]
       - [[Schnorr Signatures]]
       - [[Tapscript]]
+  - [[Community]]
 
 - Software
   - Reproducible Builds
 
 - Privacidade
+  - TOR
+  - Tails
+  - Air-gap computer
 
 - Criptografia
   - [[ECDSA]]

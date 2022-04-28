@@ -7,6 +7,7 @@ Alguns temas:
     - Mining fees
   - Mining
     - [[Energy]]
+  - [[Privacidade]]
   - [[Lightning Network]]
   - [[Segwit]]
     - [[Taproot]]

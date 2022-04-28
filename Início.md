@@ -1,11 +1,11 @@
 Alguns temas:
 
 - Bitcoin
-  - Taproot
-    - Schnorr Signatures
-    - Tapscript
+  - [[Taproot]]
+    - [[Schnorr Signatures]]
+    - [[Tapscript]]
 
 - Criptografia
-  - ECDSA
-  - Diffie–Hellman
-  - Schnorr Signatures
+  - [[ECDSA]]
+  - [[Diffie–Hellman]]
+  - [[Schnorr Signatures]]

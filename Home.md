@@ -29,3 +29,8 @@ Alguns temas:
 
 - Open bugs
   - [Mermaid Diagrams support: github/docs #15727](https://github.com/github/docs/issues/15727)
+
+- [[Altcoins]]
+  - dApps
+  - blockchains
+  - POS

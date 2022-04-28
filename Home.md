@@ -30,7 +30,17 @@ Alguns temas:
 - Open bugs
   - [Mermaid Diagrams support: github/docs #15727](https://github.com/github/docs/issues/15727)
 
+- Identity
+  - DID W3C
+
+- P2P networks
+  - SSB
+  - Bittorrent
+  - DAT
+  - [[Web3]]
+
 - [[Altcoins]]
   - dApps
   - blockchains
   - POS
+  - [[Web3]]

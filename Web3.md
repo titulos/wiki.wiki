@@ -1,0 +1,2 @@
+- https://blog.fabricio.org/vamos-falar-sobre-web3/
+- https://blog.fabricio.org/tag/web3/

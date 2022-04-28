@@ -4,10 +4,16 @@ Alguns temas:
   - [[Transactions]]
     - UTXO
     - Script
+  - [[Lightning Network]]
   - [[Segwit]]
     - [[Taproot]]
       - [[Schnorr Signatures]]
       - [[Tapscript]]
+
+- Software
+  - Reproducible Builds
+
+- Privacidade
 
 - Criptografia
   - [[ECDSA]]

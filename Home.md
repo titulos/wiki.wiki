@@ -1,6 +1,8 @@
 Alguns temas:
 
 - Bitcoin
+  - [[Transactions]]
+    - UTXO
   - [[Segwit]]
     - [[Taproot]]
       - [[Schnorr Signatures]]

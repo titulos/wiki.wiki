@@ -1,0 +1,2 @@
+- https://en.wikipedia.org/wiki/Lightning_Network
+- https://lightning.network/

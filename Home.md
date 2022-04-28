@@ -4,6 +4,7 @@ Alguns temas:
   - [[Transactions]]
     - UTXO
     - Script
+    - Mining fees
   - Mining
     - [[Energy]]
   - [[Lightning Network]]

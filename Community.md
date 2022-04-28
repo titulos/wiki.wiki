@@ -1,0 +1,3 @@
+- https://lists.linuxfoundation.org/mailman/listinfo/bitcoin-dev
+- https://lists.linuxfoundation.org/mailman/listinfo/lightning-dev
+- 

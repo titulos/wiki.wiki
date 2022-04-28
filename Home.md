@@ -4,13 +4,14 @@ Alguns temas:
   - [[Transactions]]
     - UTXO
     - Script
+  - Mining
+    - [[Energy]]
   - [[Lightning Network]]
   - [[Segwit]]
     - [[Taproot]]
       - [[Schnorr Signatures]]
       - [[Tapscript]]
   - [[Community]]
-  - [[Energy]]
 
 - Software
   - Reproducible Builds

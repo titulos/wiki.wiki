@@ -12,4 +12,4 @@ Alguns temas:
   - [[Schnorr Signatures]]
 
 - Open bugs
-  - https://github.com/github/docs/issues/15727
+  - [Mermaid Diagrams support: github/docs #15727](https://github.com/github/docs/issues/15727)

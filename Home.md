@@ -18,10 +18,7 @@ Alguns temas:
 - Software
   - Reproducible Builds
 
-- Privacidade
-  - TOR
-  - Tails
-  - Air-gap computer
+- [[Privacidade]]
 
 - Criptografia
   - [[ECDSA]]

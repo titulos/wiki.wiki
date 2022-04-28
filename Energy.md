@@ -1,1 +1,2 @@
 - https://thismachinegreens.com/
+- https://escholarship.org/uc/item/8vf573nb

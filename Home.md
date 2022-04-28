@@ -24,6 +24,7 @@ Alguns temas:
   - [[ECDSA]]
   - [[Diffie–Hellman]]
   - [[Schnorr Signatures]]
+  - [[Blind signatures]]
 
 - Open bugs
   - [Mermaid Diagrams support: github/docs #15727](https://github.com/github/docs/issues/15727)

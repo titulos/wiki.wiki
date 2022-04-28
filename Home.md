@@ -1,9 +1,10 @@
 Alguns temas:
 
 - Bitcoin
-  - [[Taproot]]
-    - [[Schnorr Signatures]]
-    - [[Tapscript]]
+  - [[Segwit]]
+    - [[Taproot]]
+      - [[Schnorr Signatures]]
+      - [[Tapscript]]
 
 - Criptografia
   - [[ECDSA]]

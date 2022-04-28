@@ -10,6 +10,7 @@ Alguns temas:
       - [[Schnorr Signatures]]
       - [[Tapscript]]
   - [[Community]]
+  - [[Energy]]
 
 - Software
   - Reproducible Builds

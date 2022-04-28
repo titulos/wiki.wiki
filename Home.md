@@ -33,7 +33,7 @@ Alguns temas:
 - Identity
   - DID W3C
 
-- P2P networks
+- Decentralization
   - SSB
   - Bittorrent
   - DAT
@@ -43,4 +43,5 @@ Alguns temas:
   - dApps
   - blockchains
   - POS
+  - NFT
   - [[Web3]]

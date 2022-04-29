@@ -25,6 +25,7 @@ Alguns temas:
   - [[Diffie–Hellman]]
   - [[Schnorr Signatures]]
   - [[Blind signatures]]
+  - [[Zero-knowledge proof]]
 
 - Open bugs
   - [Mermaid Diagrams support: github/docs #15727](https://github.com/github/docs/issues/15727)
